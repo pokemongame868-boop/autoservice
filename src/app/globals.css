@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+/* =============================================================================
+   Design tokens — dark industrial theme
+   ============================================================================= */
+
+:root {
+  --bg:        #0d0d0f;
+  --surface-1: #141416;
+  --surface-2: #1c1c1f;
+  --border:    #2a2a2e;
+  --text-1:    #f0f0f0;
+  --text-2:    #9b9ba4;
+  --text-3:    #55555e;
+  --accent:    #e8ff47;       /* electric lime — memorable, industrial */
+  --red:       #ff4d4d;
+
+  --font-sans: 'DM Sans',  system-ui, sans-serif;
+  --font-mono: 'DM Mono',  'Courier New', monospace;
+}
+
+/* =============================================================================
+   Base reset
+   ============================================================================= */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { -webkit-font-smoothing: antialiased; }
+
+body {
+  font-family: var(--font-sans);
+  background:  var(--bg);
+  color:       var(--text-1);
+  line-height: 1.5;
+}
+
+/* =============================================================================
+   Scrollbar
+   ============================================================================= */
+
+::-webkit-scrollbar       { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--surface-1); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-3); }
+
+/* =============================================================================
+   Tailwind utilities for CSS variables
+   ============================================================================= */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

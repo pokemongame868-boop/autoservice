@@ -1,0 +1,31 @@
+sku,name,description,unit_price,stock_qty,reorder_level,is_active
+BMW-E46-FENDER-R,Крыло переднее правое BMW 3 Series E46,Переднее правое крыло для BMW 3 Series E46 1998-2005,85000,3,1,true
+BMW-E46-FENDER-L,Крыло переднее левое BMW 3 Series E46,Переднее левое крыло для BMW 3 Series E46 1998-2005,85000,3,1,true
+BMW-E46-HOOD,Капот BMW 3 Series E46,Капот для BMW 3 Series E46 1998-2005,140000,2,1,true
+BMW-E46-BUMPER-F,Бампер передний BMW 3 Series E46,Передний бампер для BMW 3 Series E46 1998-2005,95000,3,1,true
+BMW-E60-HEADLIGHT-R,Фара правая BMW 5 Series E60,Правая передняя фара для BMW 5 Series E60 2003-2010,120000,2,1,true
+BMW-E60-HEADLIGHT-L,Фара левая BMW 5 Series E60,Левая передняя фара для BMW 5 Series E60 2003-2010,120000,2,1,true
+BMW-F10-MIRROR-R,Зеркало правое BMW 5 Series F10,Правое боковое зеркало для BMW 5 Series F10 2010-2017,75000,3,1,true
+BMW-F10-MIRROR-L,Зеркало левое BMW 5 Series F10,Левое боковое зеркало для BMW 5 Series F10 2010-2017,75000,3,1,true
+BMW-F30-RADIATOR,Радиатор охлаждения BMW 3 Series F30,Радиатор двигателя для BMW 3 Series F30 2011-2019,110000,4,1,true
+BMW-F30-BRAKE-DISC-F,Тормозной диск передний BMW 3 Series F30,Передний тормозной диск для BMW 3 Series F30 2011-2019,45000,8,2,true
+BMW-F30-PADS-F,Колодки передние BMW 3 Series F30,Комплект передних тормозных колодок для BMW 3 Series F30,38000,10,3,true
+BMW-X5-E70-SHOCK-F,Амортизатор передний BMW X5 E70,Передний амортизатор для BMW X5 E70 2006-2013,95000,6,2,true
+BMW-X5-F15-AIR-FILTER,Воздушный фильтр BMW X5 F15,Воздушный фильтр двигателя для BMW X5 F15 2013-2018,18000,12,4,true
+BMW-N52-OIL-FILTER,Масляный фильтр BMW N52,Масляный фильтр двигателя BMW N52,9000,20,5,true
+BMW-N20-SPARK-PLUG,Свеча зажигания BMW N20,Свеча зажигания для двигателя BMW N20,7000,24,6,true
+MB-W124-FENDER-R,Крыло переднее правое Mercedes-Benz W124,Переднее правое крыло для Mercedes-Benz E-Class W124 1984-1997,90000,2,1,true
+MB-W124-FENDER-L,Крыло переднее левое Mercedes-Benz W124,Переднее левое крыло для Mercedes-Benz E-Class W124 1984-1997,90000,2,1,true
+MB-W124-HOOD,Капот Mercedes-Benz W124,Капот для Mercedes-Benz E-Class W124 1984-1997,150000,1,1,true
+MB-W210-BUMPER-F,Бампер передний Mercedes-Benz W210,Передний бампер для Mercedes-Benz E-Class W210 1995-2002,100000,2,1,true
+MB-W211-HEADLIGHT-R,Фара правая Mercedes-Benz W211,Правая передняя фара для Mercedes-Benz E-Class W211 2002-2009,125000,2,1,true
+MB-W211-HEADLIGHT-L,Фара левая Mercedes-Benz W211,Левая передняя фара для Mercedes-Benz E-Class W211 2002-2009,125000,2,1,true
+MB-W212-MIRROR-R,Зеркало правое Mercedes-Benz W212,Правое боковое зеркало для Mercedes-Benz E-Class W212 2009-2016,80000,3,1,true
+MB-W212-MIRROR-L,Зеркало левое Mercedes-Benz W212,Левое боковое зеркало для Mercedes-Benz E-Class W212 2009-2016,80000,3,1,true
+MB-W204-RADIATOR,Радиатор охлаждения Mercedes-Benz W204,Радиатор двигателя для Mercedes-Benz C-Class W204 2007-2014,105000,4,1,true
+MB-W204-BRAKE-DISC-F,Тормозной диск передний Mercedes-Benz W204,Передний тормозной диск для Mercedes-Benz C-Class W204,42000,8,2,true
+MB-W204-PADS-F,Колодки передние Mercedes-Benz W204,Комплект передних тормозных колодок для Mercedes-Benz C-Class W204,36000,10,3,true
+MB-ML-W164-SHOCK-F,Амортизатор передний Mercedes-Benz ML W164,Передний амортизатор для Mercedes-Benz ML W164 2005-2011,90000,6,2,true
+MB-W166-AIR-FILTER,Воздушный фильтр Mercedes-Benz ML/GLE W166,Воздушный фильтр двигателя для Mercedes-Benz ML/GLE W166 2011-2019,17000,12,4,true
+MB-M271-OIL-FILTER,Масляный фильтр Mercedes-Benz M271,Масляный фильтр двигателя Mercedes-Benz M271,8500,20,5,true
+MB-M274-SPARK-PLUG,Свеча зажигания Mercedes-Benz M274,Свеча зажигания для двигателя Mercedes-Benz M274,7500,24,6,true
